@@ -9,15 +9,27 @@ namespace C50_GSat_Basics05
             #region
             //Q1.Add a private string password = "secret"; field to a Book class. Try to print it from Main
             //  (outside the class). What happens, and why?
-            Book book = new Book();
-            Console.WriteLine(book.Password);
+            //Book book = new Book();
+            //Console.WriteLine(book.Password);
             //'Book.password' is inaccessible due to its protection level
             //• Encapsulation: The private keyword enforces encapsulation by hiding internal data from outside classes.
             //• Scope Restriction: Because Main is outside the Book class,
             //it does not have permission to read or modify private members directly.
             #endregion
+
+            #region
+            //Q2.Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
+            Book book = new Book();
+            Console.WriteLine(book.copiesInStock);
+            //• Internal Access: The internal keyword allows access to the member within the same assembly.
+            //• Compilation: Yes, it compiles because Main is in the same assembly as the Book class.
+            #endregion
+
+            #region
+            
+            #endregion
         }
     }
 
- 
+
 }
