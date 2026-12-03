@@ -19,14 +19,17 @@ namespace C50_GSat_Basics05
 
             #region
             //Q2.Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why ?
-            Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
             //• Internal Access: The internal keyword allows access to the member within the same assembly.
             //• Compilation: Yes, it compiles because Main is in the same assembly as the Book class.
             #endregion
 
             #region
-            
+            //Q3.Add a public string Title; field to Book. Set it and print it from Main.
+            Book book = new Book();
+            book.Title = "The Great Book";
+            Console.WriteLine(book.Title);
             #endregion
         }
     }
