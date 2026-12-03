@@ -1,9 +1,13 @@
-﻿using System.Security;
+﻿using System.Drawing;
+using System.Security;
 
 namespace C50_GSat_Basics05
 {
+    enum Genre { Fiction, NonFiction, Science };
     internal class Program
     {
+
+  
         static void Main(string[] args)
         {
             #region
@@ -27,11 +31,19 @@ namespace C50_GSat_Basics05
 
             #region
             //Q3.Add a public string Title; field to Book. Set it and print it from Main.
-            Book book = new Book();
-            book.Title = "The Great Book";
-            Console.WriteLine(book.Title);
+            //Book book = new Book();
+            //book.Title = "The Great Book";
+            //Console.WriteLine(book.Title);
             #endregion
-        }
+
+
+            //Q4.Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
+            Book book = new Book();
+            book.BookGenre = Genre.Science;
+            Console.WriteLine(book.BookGenre);
+        
+    }
     }
 
 

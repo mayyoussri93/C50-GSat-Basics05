@@ -8,6 +8,8 @@ namespace C50_GSat_Basics05
     {
         //private string Password = "secret";
         //internal int copiesInStock = 5;
-        public string Title;
+        //public string Title;
+       
+             public Genre BookGenre { get; set; }
     }
 }
