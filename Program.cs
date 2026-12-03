@@ -64,6 +64,15 @@ namespace C50_GSat_Basics05
             #endregion
 
 
+            #region
+            //Q8.Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+            //print the result.
+
+            string genreText = "Science";
+            Genre parsedGenre = Enum.Parse<Genre>(genreText);
+            Console.WriteLine(parsedGenre);
+            #endregion
+
         }
     }
 
