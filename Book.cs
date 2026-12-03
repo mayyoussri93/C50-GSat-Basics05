@@ -4,7 +4,7 @@ using System.Text;
 
 namespace C50_GSat_Basics05
 {
-    internal class Book
+    internal class Y
     {
         //private string Password = "secret";
         //internal int copiesInStock = 5;
